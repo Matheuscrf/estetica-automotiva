@@ -1,0 +1,7 @@
+{
+  "name": "estetica-automotiva",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}
